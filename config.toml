@@ -1,0 +1,29 @@
+# =========================================================================
+# ARQUIVO DE CONFIGURAÇÃO DO PROJETO
+# Define os parâmetros padrão da execução (podem ser sobrescritos via CLI).
+# =========================================================================
+
+[outputs]
+# Define se o acompanhamento passo a passo será exibido na tela durante a execução
+exibir_prints_acompanhamento = true
+
+[medias]
+# Define as mídias aceitas
+digital_ok = true
+impressa_ok = true
+
+[formats]
+# Define os formatos de arquivo válidos
+txt_ok = true
+pdf_ok = true
+epub_ok = true
+kindle = false
+prioridade = ["PDF", "EPUB", "MOBI", "TXT"]
+
+[targets]
+# Define os sites de origem aceitos
+gutenberg_ok = true
+internet_archive_ok = true
+gitenberg_ok = true
+books_to_scrape_ok = true
+amazon_ok = true
