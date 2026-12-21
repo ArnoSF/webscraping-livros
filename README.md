@@ -1,5 +1,8 @@
 # Automação de Webscraping e Pesquisa de Livros
 
+[![Python 3.12+](https://shields.io)](https://python.org)
+[![License: MIT](https://shields.io)](LICENSE)
+
 Rotina automatizada em Python para busca, validação bibliográfica, comparação de formatos digitais/impressos e consolidação de preços de livros a partir de uma planilha Excel (`data/raw/Lista de Livros.xlsx`), exportando os melhores links e valores encontrados em `data/processed/Lista_de_Livros_Atualizada.xlsx`.
 
 🔗 **[Acesse a Documentação Técnica Online (GitHub Pages)](https://arnosf.github.io/webscraping-livros/)**
